@@ -1,0 +1,1 @@
+{"name":"mr-nova","version":"1.0.0","type":"module","scripts":{"build:data":"node scripts/build-products.mjs","images":"node scripts/fetch-images.mjs"},"engines":{"node":">=18"}}

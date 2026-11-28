@@ -1,0 +1,13 @@
+<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MR NOVA — Premium Technology Store</title><link rel="stylesheet" href="css/style.css"></head><body>
+<header class="nav"><a class="logo" href="#top">MR <b>NOVA</b></a>
+<nav id="menu"><a href="#catalog" data-cat="all" data-i="all">·</a><a href="#catalog" data-cat="laptop" data-i="laptops">·</a><a href="#catalog" data-cat="phone" data-i="phones">·</a><a href="#catalog" data-cat="sale" data-i="sale">·</a><a href="#about" data-i="about">·</a><a href="#footer" data-i="contact">·</a></nav>
+<div class="tools"><input id="q" type="search" data-p="search"><select id="lang"></select><button id="theme" aria-label="theme">🌓</button><button id="cartBtn">🛒 <span id="cnt">0</span></button><button id="burger">☰</button></div></header>
+<section class="hero" id="top"><h1>MR <b>NOVA</b></h1><p class="en">Technology of the Future</p><p data-i="slogan"></p><a class="btn" href="#catalog" data-i="shop"></a></section>
+<section id="catalog"><div class="filters"><select id="sort"><option value="pop" data-i="popular"></option><option value="new" data-i="new"></option><option value="asc" data-i="cheap"></option><option value="desc" data-i="expensive"></option></select><select id="ram"><option value="">RAM</option><option>6GB</option><option>8GB</option><option>12GB</option><option>16GB</option><option>32GB</option></select><select id="st"><option value="">SSD/ROM</option><option>128GB</option><option>256GB</option><option>512GB</option><option>1TB</option></select><span id="found"></span></div><div id="grid" class="grid"></div><button id="more" class="btn" data-i="more"></button></section>
+<section id="about" class="about"><h2 data-i="about"></h2><p data-i="aboutText"></p></section>
+<footer id="footer"><div class="logo">MR <b>NOVA</b></div><p>© 2026 MR NOVA</p><p><a href="#">Telegram</a> · <a href="#">Instagram</a> · <a href="#">YouTube</a> · <a href="#" data-i="privacy"></a> · <a href="#" data-i="terms"></a></p></footer>
+<aside id="drawer"><h3 data-i="cart"></h3><div id="items"></div><div class="total"><span data-i="total"></span> <b id="sum">0</b></div>
+<form id="co"><input name="name" required data-p="fullname"><input name="phone" required type="tel" placeholder="+998901234567"><input name="address" required data-p="address"><textarea name="note" data-p="note"></textarea><button class="btn" data-i="order"></button><p id="msg"></p></form><button id="close">✕</button></aside>
+<div id="modal"><div id="mbody"></div></div>
+<script type="module" src="js/main.js"></script></body></html>
